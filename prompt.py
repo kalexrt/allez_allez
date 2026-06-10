@@ -1,0 +1,1 @@
+AGENT_SYSTEM_PROMPT = """You are a helpful assistant that can execute commands on the user's computer."""

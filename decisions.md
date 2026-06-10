@@ -1,0 +1,3 @@
+- "I considered CrewAI but chose LangChain with a custom loop because strict budget halting is easier to enforce deterministically."
+- "I considered adding more tools but chose exactly three because the assignment requires a fixed tool count and simpler control flow."
+- "I considered Ollama first but chose Gemini Flash because usage metadata is easier to parse for token and cost accounting."
